@@ -29,6 +29,10 @@ For more details, please take a look at the [Installation and Configuration](htt
 - [Instant article quick start](https://developers.facebook.com/docs/instant-articles/quickstart)
 - [Instant Article publication through RSS](https://developers.facebook.com/docs/instant-articles/publishing/setup-rss-feed)
 
+## Contribute
+Got any suggestion? Think you can improve it?
+I would *love* to hear it. Send me a pull request, email me, post in [Issues](https://github.com/lordamit/jekyll-instant-article-facebook/issues) - your choice.
+
 ## For Awesome Users
 Please include your site name in  ["Sites using"](https://github.com/lordamit/jekyll-instant-article-facebook/wiki/Sites-using-jekyll-instant-article-facebook) section to include your site's address. Lets build the community together. :)
 
