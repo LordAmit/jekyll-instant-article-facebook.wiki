@@ -1,3 +1,4 @@
+# Facebook Instant Article for Jekyll ⚡ RSS Feed
 ## What is it?
 Facebook instant article helps you to read articles from Facebook in a special format that loads blazingly fast in your Facebook app. This requires storing an instant version of your article in Facebook. To submit the articles to Facebook in an automatic way, there are two approaches.
 
