@@ -1,8 +1,13 @@
 ## What is it?
-Facebook instant articles rss feed generator for Jekyll static site generator. It is based on liquid tags and insanely simple!
+Facebook instant article helps you to read articles from Facebook in a special format that loads blazingly fast in your Facebook app. This requires storing an instant version of your article in Facebook. To submit the articles to Facebook in an automatic way, there are two approaches.
+
+- RSS
+- API
+
+This tool generates Facebook instant article compatible RSS feed.
 
 ## Why?
-- Simple - requires only a liquid based xml file
+- Simple - requires **only one liquid based xml file**
 - Low overhead
 - Easy
 - Configurable
