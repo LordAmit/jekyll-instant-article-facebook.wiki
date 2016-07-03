@@ -14,7 +14,7 @@ By configuring several things in `_config.yml` and in the `front matter YAML` of
 - `instantfeedback`, that will allow your readers to like images used in your article
 - `credit`, that will append the credit related texts at the end of the instant article, in case you have used materials by others.
 
-For more details, please take a look at the Installation and Configuration section.
+For more details, please take a look at the [Installation and Configuration](https://github.com/lordamit/jekyll-instant-article-facebook/wiki/Installation--and--Configuration) section.
 
 ## References
 - [Facebook instant article documentation](https://developers.facebook.com/docs/instant-articles/)
